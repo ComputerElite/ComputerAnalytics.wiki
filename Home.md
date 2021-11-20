@@ -21,10 +21,10 @@ This data is being collected in [this file](https://github.com/ComputerElite/Com
 - Your IP adress (to count the amount of persons accessing the website)
 - Your User Agent (aka browser)
 
-This data is being collected in the Function `Recieve` in `AnalyticsData` which is at the time or writing [here](https://github.com/ComputerElite/ComputerAnalytics/blob/main/Program.cs#L679)
+This data is being collected in the Function `Recieve` in `AnalyticsData` which is at the time or writing [here](https://github.com/ComputerElite/ComputerAnalytics/blob/main/Program.cs#L985)
 
 # How can I view my statistics?
-After you started the server as an Administrator open `http://localhost:502/analytics`. From there you can click links or the boxes to filter for that specific value (referrer, host, endpoint, query string, date)
+After you started the server as an Administrator open `http://localhost:502/`. Then get the master token from the config file in the analytics folder and log in. Then add the website you want to collect statistics on. Copy its private token and then log in with that token. Now you can click links or the boxes to filter for that specific value (referrer, host, endpoint, query string, date).
 
 # How do I add it to my site?
 To see my implementation on https://computerelite.github.io check [here](https://github.com/ComputerElite/ComputerAnalytics/wiki/Implementation-on-my-site)
@@ -39,7 +39,7 @@ analyticsServer.AddToServer(server); // This will add every endpoint needed for 
 ```
 Then in your html files add the js file `/analytics.js`:
 ```html
-<script src="/analytics.js">
+<script src="/analytics.js?origin=https://yoursite.com">
 ```
 
 ### Hosting your site somewhere else?
