@@ -27,7 +27,7 @@ This data is being collected in the Function `Recieve` in `AnalyticsData` which 
 After you started the server as an Administrator open `http://localhost:502/analytics`. From there you can click links or the boxes to filter for that specific value (referrer, host, endpoint, query string, date)
 
 # How do I add it to my site?
-To see my implementation on https://computerelite.github.io check [here TODO]()
+To see my implementation on https://computerelite.github.io check [here](https://github.com/ComputerElite/ComputerAnalytics/wiki/Implementation-on-my-site)
 
 ### If you host your Website with [ComputerUtils Webserver](https://github.com/ComputerElite/ComputerUtils/blob/main/ComputerUtils/ComputerUtils.Webserver.cs) 
 simply add this project as a reference and do following
@@ -52,4 +52,7 @@ navigator.sendBeacon("http://yourNiceSiteWhichIsHostingComputerAnalytics/analyti
 ```
 where you replace the link with the right one.
 
-If you cannot host a C# server I reccommend looking at the implementation of [my site TODO]()
+If you cannot host a C# server I reccommend looking at the implementation of [my site](https://github.com/ComputerElite/ComputerAnalytics/wiki/Implementation-on-my-site)
+
+# Need help setting everything up?
+Create a GitHub issue and describe your problem as well as you can
