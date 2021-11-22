@@ -24,36 +24,35 @@ This data is being collected in [this file](https://github.com/ComputerElite/Com
 
 This data is being collected in the Function `Recieve` in `AnalyticsData` which is [in this file](https://github.com/ComputerElite/ComputerAnalytics/blob/main/Program.cs) at the bottom.
 
-# How can I view my statistics?
-After you started the server as an Administrator open `http://localhost:502/`. Then get the master token from the config file in the analytics folder and log in. Then add the website you want to collect statistics on. Copy its private token and then log in with that token. Now you can click links or the boxes to filter for that specific value (referrer, host, endpoint, query string, date).
+# How do I set it up?
+Deploy the server on some PC. Then start it **as administrator** and open `http://[server ip here]: 502` (you can change the port in the config). Then get the master token for your server by checking the json file in `analytics/config.json`(it is recommended to save the token somewhere for easy access). Type it in the token box and log in. From here you can manage the server:
 
-# How do I add it to my site?
-To see my implementation on https://computerelite.github.io check [here](https://github.com/ComputerElite/ComputerAnalytics/wiki/Implementation-on-my-site)
+### Set the public address (required)
+Put in the ip under which your server is always accessible. (e. g. I use `http://analytics.rui2015.me`). Click `Save public address` and you're set up.
 
-### If you host your Website with [ComputerUtils Webserver](https://github.com/ComputerElite/ComputerUtils/blob/main/ComputerUtils/ComputerUtils.Webserver.cs) 
-simply add this project as a reference and do following
-```csharp
-HttpServer server = new HttpServer(); // If you already have a server setup you don't need to create a new one
-AnalyticsServer analyticsServer = new AnalyticsServer();
-server.StartServer(502); // The argument of the function is the port the server will be running on.
-analyticsServer.AddToServer(server); // This will add every endpoint needed for analytics to your server
-```
-Then in your html files add the js file `/analytics.js`:
-```html
-<script src="/analytics.js?origin=https://yoursite.com">
-```
+### Add a website for which you want to see analytics
+1. Add the website on the analytics server by putting in your website in the `Website URL` box (e. g. `https://computerelite.github.io`; THE WEBSITE MUST NOT END WITH `/`).
 
-### Hosting your site somewhere else?
-You'll have to edit the analytics script and then add it to your site.
-Edit [this file](https://github.com/ComputerElite/ComputerAnalytics/blob/main/analytics.js):
-1. Remove `const analyticsHosts = [{0}]` from the file.
-2. Change the last line with code to
+You'll see a new box at the bottom with labels `public` and `private`. Save the `private` token for later (it is used to see analytics. If you ever leak it press `Renew tokens`)
+
+2. Add the analytics script to your website:
+a) Got a script which is linked on every page of your site? Add following to the script:
 ```js
-navigator.sendBeacon("http://yourNiceSiteWhichIsHostingComputerAnalytics/analytics", blob)
+var script = document.createElement("script");
+script.src = "https://PublicAddressHere/analytics.js?origin=" + location.origin;
+document.head.appendChild(script);
 ```
-where you replace the link with the right one.
+where you replace `PublicAddressHere` with your ComputerAnalytics server ip or domain which is always accessible (e. g. `analytics.rui2015.me`)
+### Want to see your Analytics?
+Go back to the login and put in the private token of the site you want to see Analytics (this is under the manage section of ComputerAnalytics once you log in with the master token).
 
-If you cannot host a C# server I reccommend looking at the implementation of [my site](https://github.com/ComputerElite/ComputerAnalytics/wiki/Implementation-on-my-site)
+You're set. You can now see everything what's going on on your site.
+
+#### You're set up
+If you get issues, have questions or have any suggestions feel free to open an GitHub issue
+
+### Want to see the implementation on my site?
+Click [here](https://github.com/ComputerElite/ComputerAnalytics/wiki/Implementation-on-my-site)
 
 # Need help setting everything up?
 Create a GitHub issue and describe your problem as well as you can
