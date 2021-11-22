@@ -14,6 +14,7 @@ We'll devide this into 2 sections:
 - where you are on the website including everything in the address bar
 - When you opened the site and when you closed it
 - From which site you came
+- Your screen size in pixels (e. g. width: 1920, height: 1080)
 
 This data is being collected in [this file](https://github.com/ComputerElite/ComputerAnalytics/blob/main/analytics.js)
 
@@ -21,7 +22,7 @@ This data is being collected in [this file](https://github.com/ComputerElite/Com
 - Your IP adress (to count the amount of persons accessing the website)
 - Your User Agent (aka browser)
 
-This data is being collected in the Function `Recieve` in `AnalyticsData` which is at the time or writing [here](https://github.com/ComputerElite/ComputerAnalytics/blob/main/Program.cs#L985)
+This data is being collected in the Function `Recieve` in `AnalyticsData` which is [in this file](https://github.com/ComputerElite/ComputerAnalytics/blob/main/Program.cs) at the bottom.
 
 # How can I view my statistics?
 After you started the server as an Administrator open `http://localhost:502/`. Then get the master token from the config file in the analytics folder and log in. Then add the website you want to collect statistics on. Copy its private token and then log in with that token. Now you can click links or the boxes to filter for that specific value (referrer, host, endpoint, query string, date).
