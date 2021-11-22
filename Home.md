@@ -46,6 +46,14 @@ where you replace `PublicAddressHere` with your ComputerAnalytics server ip or d
 ### Want to see your Analytics?
 Go back to the login and put in the private token of the site you want to see Analytics (this is under the manage section of ComputerAnalytics once you log in with the master token).
 
+### Want daily updates to your sites status over Discord?
+Don't worry. I got ya covered.
+Create a Discord webhook and copy it's url (you'll find plenty of guides online). Now it depends where you paste it:
+a) Want to only get updates aboout your side? Paste it into the webhook url box under your sites url and click save webhook url.
+b) Want to get updates about the ComputerAnalytics server status? Paste it into the master webhook url box and hit save
+
+You'll now get daily updates about the status of ComputerAnalytics and your website. For detailed real time data you can always check the analytics online.
+
 You're set. You can now see everything what's going on on your site.
 
 #### You're set up
