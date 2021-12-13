@@ -11,7 +11,7 @@ Every Analytic is stored in a seperate file in the servers directory. Analytics 
 
 We'll devide this into 2 sections:
 ### Data provided via a POST request (what you send)
-- where you are on the website including everything in the address bar
+- where you are on the website including everything in the address bar (excluding query strings for security reasons)
 - When you opened the site and when you closed it
 - From which site you came
 - Your screen size in pixels (e. g. width: 1920, height: 1080)
