@@ -25,7 +25,7 @@ This data is being collected in [this file](https://github.com/ComputerElite/Com
 This data is being collected in the Function `Recieve` in `AnalyticsData` which is [in this file](https://github.com/ComputerElite/ComputerAnalytics/blob/main/Program.cs) at the bottom.
 
 # How do I set it up?
-Deploy the server on some PC. Then start it **as administrator** and open `http://[server ip here]: 502` (you can change the port in the config). Then get the master token for your server by checking the json file in `analytics/config.json`(it is recommended to save the token somewhere for easy access). Type it in the token box and log in. From here you can manage the server:
+Deploy the server on some PC. Then start it **as administrator** and open `http://[server ip here]:502` (you can change the port in the config). Then get the master token for your server by running `ComputerAnalytics.exe -dmt` (it is recommended to save the token somewhere for easy access). Type it in the token box and log in. From here you can manage the server:
 
 ### Set the public address (required)
 Put in the ip under which your server is always accessible. (e. g. I use `http://analytics.rui2015.me`). Click `Save public address` and you're set up.
