@@ -8,7 +8,7 @@ This will explain how I implemented ComputerAnalytics on my site:
 
 # Implementation
 ## Server-side
-I deployed ComputerAnalytics on a raspberry pi which runs Ubuntu with the Dotnet runtime. Then I went through the setup (dexribed in the home page).
+I deployed ComputerAnalytics on a raspberry pi which runs Ubuntu with the Dotnet runtime. Then I went through the setup (desribed in the home page).
 
 ## client-side script
 Code: https://github.com/ComputerElite/ComputerElite.github.io/blob/cbd6383245840ddea3aa35aacedb392c1f0bbdd4/js/standard.js#L146
