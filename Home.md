@@ -15,11 +15,11 @@ We'll devide this into 2 sections:
 - When you opened the site and when you closed it
 - From which site you came
 - Your screen size in pixels (e. g. width: 1920, height: 1080)
+- A randomly generated id for your browser. This is used to anonymously count how many people visit the site
 
 This data is being collected in [this file](https://github.com/ComputerElite/ComputerAnalytics/blob/main/analytics.js)
 
 ### Date collected by the server (which come by default with every http request)
-- Your IP adress (to count the amount of persons accessing the website; This value is being hashed multiple times so it is harder to associate with you. And your ip usually changes every few days)
 - Your User Agent (aka browser and operating system)
 
 This data is being collected in the Function `Recieve` in `AnalyticsData` which is [in this file](https://github.com/ComputerElite/ComputerAnalytics/blob/main/Program.cs) at the bottom.
