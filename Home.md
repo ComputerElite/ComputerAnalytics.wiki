@@ -7,7 +7,7 @@ ComputerAnalytics is inspired by Google Analytics. It's basically an open source
 
 # What data is being collected and stored?
 #### **Everything is stored in plain text atm**
-Every Analytic is stored in a seperate file in the servers directory. Analytics can only be recieved if the server is on. However if you get the analytics from somewhere else you can import them
+Every Analytic is stored in a MongoDB Collection. Analytics can only be recieved if the server is on. However if you get the analytics from somewhere else you can import them
 
 We'll devide this into 2 sections:
 ### Data provided via a POST request (what you send)
